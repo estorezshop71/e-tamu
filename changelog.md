@@ -51,6 +51,7 @@ Zona waktu tanggal: Asia/Jakarta (WIB).
 - [Tahap 6] Catatan peringatan "Batas Keamanan Versi Demo MVP" pada halaman login dihapus dan digantikan dengan keterangan "Akses Terotentikasi Supabase".
 
 ### Diperbaiki
+- [Tahap 6] Penambahan nilai fallback default koneksi Supabase pada `src/lib/supabase.ts`, `src/data/index.ts`, dan `src/lib/auth.ts` agar aplikasi di Cloudflare Pages tetap terhubung secara otomatis ke database cloud meskipun environment variables belum dimasukkan manual di dashboard Cloudflare.
 - [Tahap 6] Celah privasi PII pada `src/pages/public/SuccessPage.tsx` diperbaiki dengan menghapus fallback pengambilan data tamu lain saat URL sukses diakses langsung tanpa sesi pendaftaran baru.
 - [Tahap 6] Akses langsung `localStorage` pada `src/pages/admin/DashboardPage.tsx` diperbaiki agar seluruh akses data melalui abstraksi repositori terpusat.
 - [Tahap 6] Penanganan error PGRST205 (*schema cache not found*) dengan penyediaan file DDL migrasi SQL mandiri `supabase_schema.sql`.
