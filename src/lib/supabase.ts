@@ -10,11 +10,14 @@ function getEnvVar(key: string): string | undefined {
   return undefined;
 }
 
-const supabaseUrl = getEnvVar('VITE_SUPABASE_URL') || '';
+const DEFAULT_SUPABASE_URL = 'https://enlnianolidjoqjottav.supabase.co';
+const DEFAULT_SUPABASE_KEY = 'sb_publishable_qKjk82yDEbN6PO1kb_cmcg_xn1Lir1-';
+
+const supabaseUrl = getEnvVar('VITE_SUPABASE_URL') || DEFAULT_SUPABASE_URL;
 const supabaseKey =
   getEnvVar('VITE_SUPABASE_PUBLISHABLE_KEY') ||
   getEnvVar('VITE_SUPABASE_ANON_KEY') ||
-  '';
+  DEFAULT_SUPABASE_KEY;
 
 export function isSupabaseConfigured(): boolean {
   return !!supabaseUrl && !!supabaseKey && supabaseUrl.startsWith('https://');

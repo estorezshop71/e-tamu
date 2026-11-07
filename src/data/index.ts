@@ -13,9 +13,9 @@ function getEnvVar(key: string): string | undefined {
   return undefined;
 }
 
-const provider = getEnvVar('VITE_STORAGE_PROVIDER');
+const provider = getEnvVar('VITE_STORAGE_PROVIDER') || 'supabase';
 
-export const isUsingSupabase = provider === 'supabase' && isSupabaseConfigured();
+export const isUsingSupabase = (provider === 'supabase' || !provider) && isSupabaseConfigured();
 
 export const visitorRepository: VisitorRepository = isUsingSupabase
   ? supabaseVisitorRepository

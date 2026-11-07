@@ -74,7 +74,7 @@ export async function loginAdmin(usernameInput: string, passwordInput: string): 
   }
 
   const provider = getEnvVar('VITE_STORAGE_PROVIDER');
-  const supabase = provider === 'supabase' ? getSupabaseClient() : null;
+  const supabase = provider === 'local' ? null : getSupabaseClient();
 
   // 1. Jika terhubung ke Supabase, gunakan autentikasi database Supabase
   if (supabase) {
