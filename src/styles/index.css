@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #0B3D26;
+  --color-primary-hover: #0F5132;
+  --color-accent: #A7F3C6;
+  --color-accent-fg: #06603A;
+  --color-bg: #F8F9FF;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EEF2FF;
+  --color-border: #D9DEEE;
+  --color-text: #0F172A;
+  --color-text-muted: #475569;
+  --color-danger: #B42318;
+
+  /* Status Colors */
+  --status-waiting-bg: #FDEFC8;
+  --status-waiting-fg: #8A4B00;
+  --status-waiting-dot: #D97706;
+
+  --status-accepted-bg: #B8F2D0;
+  --status-accepted-fg: #06603A;
+  --status-accepted-dot: #16A34A;
+
+  --status-completed-bg: #E3E8F8;
+  --status-completed-fg: #334155;
+  --status-completed-dot: #64748B;
+
+  --status-rejected-bg: #FDE0E0;
+  --status-rejected-fg: #B42318;
+  --status-rejected-dot: #DC2626;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+h1, h2, h3, .font-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
